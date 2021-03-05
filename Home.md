@@ -13,3 +13,6 @@ Börjar med lägg till en vän fuktionaliteten idag. Skapar mer problem än vad 
 
 dag 4
 Fixade hela friends systemet. Hittade problemet och lösningen till förra gångens problem. Problemet var att jag inte använde results_as_hash på ett bra sätt. Jag la även till lägg friend funktionen igen och la ihop den med show friends på förstasidan och fixade så att databasen kunde fungera ihop med hemsidan
+
+dag 5 
+Har gjort en Model.rb. Gjorde om alla sql saker till funktioner i en model.rb fil som man sedan referarar till. Fix ett problem med att inga resultat blev returnade som hashet utan som arrays. Fixade det sedan.Felet var att jag inte fick results som hashes utan som array. Fixen var att flytta upp result_as_hash
