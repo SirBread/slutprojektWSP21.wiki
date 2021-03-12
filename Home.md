@@ -16,3 +16,6 @@ Fixade hela friends systemet. Hittade problemet och lösningen till förra gång
 
 dag 5 
 Har gjort en Model.rb. Gjorde om alla sql saker till funktioner i en model.rb fil som man sedan referarar till. Fix ett problem med att inga resultat blev returnade som hashet utan som arrays. Fixade det sedan.Felet var att jag inte fick results som hashes utan som array. Fixen var att flytta upp result_as_hash
+
+dag 6 
+Tog bort gamla kommentarer, Gjorde lite undantags handering kring friends och grupper. La in det första bland admin funktionerna. Gjorde så man kan lämna grupper och ta bort vänner. Det finns lit buggar här och var men tror dom berode på saker i databasen som fanns kvar sen innan som ska tas bort.
