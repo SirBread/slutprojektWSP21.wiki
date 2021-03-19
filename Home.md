@@ -19,3 +19,6 @@ Har gjort en Model.rb. Gjorde om alla sql saker till funktioner i en model.rb fi
 
 dag 6 
 Tog bort gamla kommentarer, Gjorde lite undantags handering kring friends och grupper. La in det första bland admin funktionerna. Gjorde så man kan lämna grupper och ta bort vänner. Det finns lit buggar här och var men tror dom berode på saker i databasen som fanns kvar sen innan som ska tas bort.
+
+dag 7 
+Har lagt in hela admin sidan och undantagshantering på addfriend och addgroup. Det hela gick felfritt och utan problem. Har även börjat med att ha undantagshantering i funktionerna istället för i app.rb då de många gånger är samma undantagshantering som krävs.
