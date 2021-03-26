@@ -22,3 +22,6 @@ Tog bort gamla kommentarer, Gjorde lite undantags handering kring friends och gr
 
 dag 7 
 Har lagt in hela admin sidan och undantagshantering på addfriend och addgroup. Det hela gick felfritt och utan problem. Har även börjat med att ha undantagshantering i funktionerna istället för i app.rb då de många gånger är samma undantagshantering som krävs.
+
+Dag 8
+Har fixat buggar som fanns i admin. Tydligen så hade jag fel dag 7 när jag sa att allt gick felfritt. Problemet var att jag hade skrivit fel i model.rb i en av fuktionerna jag har där. Med det fixat så gjorde jag produktbeskrivning och börjat installerat yardoc. 
