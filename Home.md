@@ -25,3 +25,6 @@ Har lagt in hela admin sidan och undantagshantering på addfriend och addgroup. 
 
 Dag 8
 Har fixat buggar som fanns i admin. Tydligen så hade jag fel dag 7 när jag sa att allt gick felfritt. Problemet var att jag hade skrivit fel i model.rb i en av fuktionerna jag har där. Med det fixat så gjorde jag produktbeskrivning och börjat installerat yardoc. 
+
+Dag 9 
+Det fanns buggar när det kom till admins förmåga att ta bort användare och grupper som jag fixade. La även till yardoc och la kommentarer på allt
